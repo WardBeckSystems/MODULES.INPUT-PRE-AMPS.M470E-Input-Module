@@ -13,6 +13,8 @@ Ward-Beck Systems M470E, 1984|17. Wiki page: [M470E on WBSps.ca](https://wardbec
 
 <!-- module data: tools/module_specs.py, tools/forum_quotes.py -->
 
+**Rumblings from the factory:** [13 answers](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
 ## Circuit description
 
 From [1984 - M470E - Input Module (2).pdf](MANUALS/1984%20-%20M470E%20-%20Input%20Module%20(2).pdf) pages 4-8 (read by OCR; check against the pages). As data: [`CircuitDescription.json`](CircuitDescription.json).
